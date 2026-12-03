@@ -88,6 +88,7 @@ section[id] { scroll-margin-top: 24px; }
   box-shadow: none;
   text-shadow: none;
 }
+.btn:disabled { color: color-mix(in oklab, var(--color-base-content) 65%, var(--color-base-100)); }
 @media (prefers-reduced-motion: reduce) {
   .btn { transition: none; }
 }

@@ -25,8 +25,7 @@ import { APP_URL } from '../constants/navigation';
   const deny = panel?.querySelector<HTMLButtonElement>('[data-analytics-choice="denied"]');
   const allow = panel?.querySelector<HTMLButtonElement>('[data-analytics-choice="allowed"]');
 
-  if (import.meta.env.PROD && analytics.enabled && panel && settings && deny && allow &&
-    (path === '/' || path === '/beta')) {
+  if (import.meta.env.PROD && analytics.enabled && panel && settings && deny && allow && path === '/') {
     settings.hidden = false;
     panel.hidden = analytics.getChoice() !== ANALYTICS_CHOICE.UNSET;
     settings.setAttribute('aria-expanded', String(!panel.hidden));

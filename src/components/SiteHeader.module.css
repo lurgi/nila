@@ -4,11 +4,11 @@
 .brand img { width: auto; height: 26px; }
 .nav { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weight: 550; }
 .nav a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; text-decoration: none; }
-.nav a:not(.appLink):hover { color: var(--color-primary); }
-.nav .appLink { --size: 32px; --btn-p: 10px; --fontsize: 12px; min-height: 32px; }
+.nav a:hover { color: var(--color-primary); }
+.nav .appButton { --size: 32px; --btn-p: 10px; --fontsize: 12px; min-height: 32px; }
 @media (max-width: 767px) {
   .inner { min-height: 48px; gap: 8px; }
   .brand img { height: 22px; }
   .nav { gap: 8px; font-size: 12px; }
-  .nav .appLink { --btn-p: 8px; }
+  .nav .appButton { --btn-p: 8px; }
 }

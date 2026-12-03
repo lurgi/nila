@@ -2,17 +2,15 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SiteHeader } from '../components/SiteHeader';
 import { HeroSection } from '../components/HeroSection';
-import {
-  FIRST_DEMO_MOBILE_POSTER,
-  FIRST_DEMO_POSTER,
-  HERO_MOBILE_MEDIA,
-  HERO_WIDE_MEDIA,
-} from '../components/HeroVideoPreview';
 import { ContactSection } from '../components/ContactSection';
 import { SiteFooter } from '../components/SiteFooter';
 
-const title = 'nila — Instagram 댓글 분석과 관리';
-const description = 'Instagram 댓글을 분석해 먼저 살펴볼 댓글을 찾고, 검토와 처리 내역을 한곳에서 관리하세요.';
+const title = 'nila — 여러 채널의 댓글 관리';
+const descriptionLines = [
+  '여러 채널의 댓글을 한곳에서 관리하면서,',
+  '새 댓글을 살피고 걸러내는 일은 닐라에 맡기세요.',
+] as const;
+const description = descriptionLines.join(' ');
 const canonicalUrl = 'https://nila.im/';
 const shareImageUrl = new URL('/product-cards/01-ai-assistant.png', canonicalUrl).href;
 const website = {
@@ -27,8 +25,6 @@ const website = {
   <Fragment slot="head">
     <link rel="canonical" href={canonicalUrl} />
     <meta name="naver-site-verification" content="be63f478fc77390cf8d6d6b8a87c2c0b62d22d92" />
-    <link rel="preload" href={FIRST_DEMO_MOBILE_POSTER} as="image" type="image/webp" media={HERO_MOBILE_MEDIA} />
-    <link rel="preload" href={FIRST_DEMO_POSTER} as="image" type="image/webp" media={HERO_WIDE_MEDIA} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="nila" />
     <meta property="og:locale" content="ko_KR" />
@@ -46,7 +42,7 @@ const website = {
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <SiteHeader />
   <main id="main" class="landing-sections" tabindex="-1">
-    <HeroSection client:load />
+    <HeroSection descriptionLines={descriptionLines} />
     <ContactSection />
   </main>
   <SiteFooter />

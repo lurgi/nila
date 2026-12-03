@@ -4,7 +4,7 @@
 
 Instagram 댓글을 분석하고, 검토와 처리 내역을 한곳에서 관리하세요.
 
-[홈페이지](https://nila.im) · [닐라 시작하기](https://app.nila.im) · [개인정보처리방침](https://app.nila.im/privacy)
+[홈페이지](https://nila.im) · [개인정보처리방침](https://app.nila.im/privacy)
 
 ## 닐라로 할 수 있는 일
 
