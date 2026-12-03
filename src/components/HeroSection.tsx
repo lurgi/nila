@@ -6,7 +6,7 @@ export function HeroSection({ descriptionLines }: { descriptionLines: readonly [
   return (
     <section className={`site-container ${styles.hero}`} aria-labelledby="hero-title">
       <div className={styles.copy}>
-        <h1 id="hero-title">흩어진 댓글을 모으고,<br />필요한 댓글만 남기세요.</h1>
+        <h1 id="hero-title">댓글을 살피는<br />더 나은 흐름.</h1>
         <p className={styles.description}>{firstLine}<br />{' '}{secondLine}</p>
         <div className={styles.actions}>
           <button type="button" className="btn btn-primary" disabled>준비 중</button>

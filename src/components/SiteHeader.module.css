@@ -5,10 +5,10 @@
 .nav { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weight: 550; }
 .nav a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; text-decoration: none; }
 .nav a:hover { color: var(--color-primary); }
-.nav .appButton { --size: 32px; --btn-p: 10px; --fontsize: 12px; min-height: 32px; }
+.nav .appButton { --size: 32px; --btn-p: 10px; --fontsize: 13px; min-height: 32px; }
 @media (max-width: 767px) {
   .inner { min-height: 48px; gap: 8px; }
   .brand img { height: 22px; }
-  .nav { gap: 8px; font-size: 12px; }
+  .nav { gap: 8px; font-size: 13px; }
   .nav .appButton { --btn-p: 8px; }
 }
