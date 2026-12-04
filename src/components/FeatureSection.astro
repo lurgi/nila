@@ -64,4 +64,15 @@
       padding-inline-start: clamp(16px, 2vw, 24px);
     }
   }
+
+  @media (min-width: 1024px) {
+    section {
+      max-width: 1040px;
+    }
+
+    .feature-row {
+      padding-inline: max(0px, (100% - 820px) / 2);
+      column-gap: 48px;
+    }
+  }
 </style>
