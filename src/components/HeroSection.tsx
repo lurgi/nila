@@ -26,6 +26,12 @@ export function HeroSection({ descriptionLines }: { descriptionLines: readonly [
             </svg>
             <span className="sr-only">Facebook</span>
           </li>
+          <li className={`${styles.platformAvatar} ${styles.youtube}`}>
+            <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
+              <path fillRule="evenodd" d="M5.5 5h13A3.5 3.5 0 0 1 22 8.5v7a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 2 15.5v-7A3.5 3.5 0 0 1 5.5 5ZM10 8.5v7l6-3.5-6-3.5Z" />
+            </svg>
+            <span className="sr-only">YouTube</span>
+          </li>
         </ul>
       </div>
     </section>

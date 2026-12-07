@@ -7,7 +7,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  inline-size: 88px;
+  inline-size: 136px;
   min-block-size: 44px;
   margin: 24px auto 0;
   padding: 0;
@@ -28,6 +28,7 @@
 .platformAvatar svg { width: 24px; height: 24px; }
 .instagram { background: radial-gradient(circle at 30% 105%, #ffdc80, #f77737 27%, #e1306c 53%, #c13584 70%, #5851db); }
 .facebook { background: #1877f2; }
+.youtube { background: #ff0033; }
 
 .platformAvatar + .platformAvatar {
   margin-inline-start: -12px;
