@@ -6,14 +6,14 @@ import FeatureSection from '../components/FeatureSection.astro';
 import { ContactSection } from '../components/ContactSection';
 import { SiteFooter } from '../components/SiteFooter';
 
-const title = 'nila — 여러 채널의 댓글 관리';
+const title = 'nila — 댓글을 살피는 더 나은 흐름.';
 const descriptionLines = [
   '여러 채널의 댓글을 한곳에서 관리하면서,',
   '새 댓글을 살피고 걸러내는 일은 닐라에 맡기세요.',
 ] as const;
 const description = descriptionLines.join(' ');
 const canonicalUrl = 'https://nila.im/';
-const shareImageUrl = new URL('/product-cards/01-ai-assistant.png', canonicalUrl).href;
+const shareImageUrl = new URL('/nila-share.png', canonicalUrl).href;
 const website = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -36,7 +36,7 @@ const website = {
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="댓글에 어떤 반응이 있는지 물어보세요. 닐라 AI 어시스턴트가 인스타그램 배송 불만을 배송 지연, 파손, 구성품 누락으로 나눠 보여주는 화면." />
+    <meta property="og:image:alt" content="닐라 로고" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(website)} />
   </Fragment>
