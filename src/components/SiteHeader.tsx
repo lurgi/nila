@@ -1,5 +1,5 @@
 import styles from './SiteHeader.module.css';
-import { ABOUT_PATH, APP_URL } from '../constants/navigation';
+import { ABOUT_PATH } from '../constants/navigation';
 
 export function SiteHeader({ isAbout = false }: { isAbout?: boolean }) {
   return (
@@ -10,7 +10,7 @@ export function SiteHeader({ isAbout = false }: { isAbout?: boolean }) {
         </a>
         <nav aria-label="주요 메뉴" className={styles.nav}>
           <a href={ABOUT_PATH} aria-current={isAbout ? 'page' : undefined}>About</a>
-          <a href={APP_URL} className={`btn btn-primary ${styles.appLink}`}>nila 바로가기</a>
+          <button type="button" className={`btn btn-primary ${styles.appButton}`} disabled>준비 중</button>
         </nav>
       </div>
     </header>

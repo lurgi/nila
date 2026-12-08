@@ -1,10 +1,49 @@
-.hero { padding-top: clamp(64px, 7vw, 104px); }
+.hero { padding-top: var(--hero-top-space); }
 .copy { max-width: 820px; margin-inline: auto; text-align: center; }
-.copy h1 { margin-top: 0; font-size: clamp(36px, 5.2vw, 64px); line-height: 1.12; font-weight: 750; letter-spacing: -.03em; }
-.description { margin-top: 28px; font-size: clamp(16px, 1.65vw, 20px); line-height: 1.75; letter-spacing: 0; }
-.instagramWordmark { display: inline-block; width: auto; height: 1em; vertical-align: -0.20em; }
-.actions { display: flex; justify-content: center; gap: 12px; margin-top: 32px; }
+.copy h1 { margin-top: 0; font-size: clamp(32px, 4.55vw, 56px); line-height: 1.12; font-weight: 750; letter-spacing: -.03em; }
+.description { margin-top: 32px; font-size: clamp(14px, 5vw - 2px, 1.25rem); line-height: 1.75; letter-spacing: 0; }
+.actions { display: flex; justify-content: center; gap: 12px; margin-top: 36px; }
+.platformStack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 136px;
+  min-block-size: 44px;
+  margin: 24px auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.platformAvatar {
+  display: grid;
+  position: relative;
+  flex: 0 0 40px;
+  block-size: 40px;
+  place-items: center;
+  border: 2px solid var(--color-base-100);
+  border-radius: 50%;
+  color: #fff;
+}
+
+.platformAvatar svg { width: 24px; height: 24px; }
+.instagram { background: radial-gradient(circle at 30% 105%, #ffdc80, #f77737 27%, #e1306c 53%, #c13584 70%, #5851db); }
+.facebook { background: #1877f2; }
+.youtube { background: #ff0033; }
+
+.platformAvatar + .platformAvatar {
+  margin-inline-start: -12px;
+  transition: margin-inline-start 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .platformStack:hover .platformAvatar + .platformAvatar { margin-inline-start: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .platformAvatar + .platformAvatar { transition: none; }
+}
+
 @media (max-width: 767px) {
-  .desktopBreak { display: none; }
+  .copy h1 { font-size: clamp(24px, 7.5vw, 32px); }
   .actions { flex-direction: column; max-width: 360px; margin-inline: auto; }
 }

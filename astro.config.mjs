@@ -4,7 +4,7 @@ import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
 const site = 'https://nila.im';
-const excludedPaths = new Set(['/beta', '/404', '/500']);
+const excludedPaths = new Set(['/404', '/500']);
 const xmlEntities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' };
 
 export default defineConfig({

@@ -37,7 +37,7 @@
   font-synthesis: none;
   --page-gutter: 20px;
   --section-space: clamp(80px, 10vw, 144px);
-  --section-gap: 120px;
+  --hero-top-space: clamp(80px, 7vw + 16px, 120px);
 }
 
 *,
@@ -68,7 +68,7 @@ h1, h2, h3 { font-weight: 700; text-wrap: balance; }
 section[id] { scroll-margin-top: 24px; }
 :focus-visible { outline: 3px solid var(--color-primary); outline-offset: 5px; }
 .site-container { width: min(1200px, calc(100% - var(--page-gutter) * 2)); margin-inline: auto; }
-.landing-sections { display: flex; flex-direction: column; gap: var(--section-gap); }
+.landing-sections { display: flex; flex-direction: column; gap: calc(var(--hero-top-space) + 8px); }
 .eyebrow { color: var(--color-primary); font-size: 13px; font-weight: 650; letter-spacing: .08em; }
 .text-body { font-size: 1rem; line-height: 1.75; }
 .text-section-title { font-size: clamp(1.25rem, 2vw, 1.5rem); font-weight: 600; line-height: 1.4; letter-spacing: -.015em; }
@@ -88,8 +88,9 @@ section[id] { scroll-margin-top: 24px; }
   box-shadow: none;
   text-shadow: none;
 }
+.btn:disabled { color: color-mix(in oklab, var(--color-base-content) 65%, var(--color-base-100)); }
 @media (prefers-reduced-motion: reduce) {
   .btn { transition: none; }
 }
-@media (min-width: 768px) { :root { --page-gutter: 32px; --section-gap: 160px; } }
-@media (min-width: 1024px) { :root { --page-gutter: 48px; --section-gap: 192px; } }
+@media (min-width: 768px) { :root { --page-gutter: 32px; } }
+@media (min-width: 1024px) { :root { --page-gutter: 48px; } }

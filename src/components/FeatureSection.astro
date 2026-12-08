@@ -1,0 +1,61 @@
+<section class="site-container" aria-labelledby="features-title">
+  <h2 id="features-title" class="sr-only">닐라 기능 소개</h2>
+
+  <div class="feature-row">
+    <h3 class="text-section-title feature-label">댓글 관리</h3>
+    <p class="feature-description">
+      닐라가 새 댓글을 먼저 읽어요. 삭제 기준에 해당하는 댓글은 자동으로 지우고, 판단이 필요한 댓글은 검토 목록에 모아요.
+    </p>
+  </div>
+
+  <div class="feature-row">
+    <h3 class="text-section-title feature-label">댓글 이벤트</h3>
+    <p class="feature-description">
+      닐라가 이벤트 공지와 응모 댓글을 읽어요. 공지에 적힌 조건을 충족한 응모를 가려내고, 안내한 방식에 따라 당첨자를 선정해요.
+    </p>
+  </div>
+</section>
+
+<style>
+  .feature-row {
+    display: grid;
+    align-items: start;
+    gap: 12px;
+    padding-block: 36px;
+    border-block-start: 1px solid var(--color-base-300);
+  }
+
+  .feature-label {
+    font-size: 1.125rem;
+  }
+
+  .feature-description {
+    font-size: 1.25rem;
+    line-height: 1.65;
+    text-wrap: balance;
+  }
+
+  @media (min-width: 768px) {
+    .feature-row {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      align-items: baseline;
+      column-gap: clamp(32px, 5vw, 72px);
+      padding-block: clamp(56px, 6vw, 88px);
+    }
+
+    .feature-label {
+      padding-inline-start: clamp(16px, 2vw, 24px);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    section {
+      max-width: 1040px;
+    }
+
+    .feature-row {
+      padding-inline: max(0px, (100% - 820px) / 2);
+      column-gap: 48px;
+    }
+  }
+</style>
